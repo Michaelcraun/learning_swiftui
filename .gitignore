@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+
+# Xcode user-specific data
+**/xcuserdata/
+**/*.xcuserstate
+**/*.xcscmblueprint
+
+# Xcode and Swift build artifacts
+build/
+Build/
+DerivedData/
+**/DerivedData/
+*.moved-aside
+*.xcresult
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# CocoaPods / Carthage (safe to ignore if introduced later)
+Pods/
+Carthage/Build/
+
+# Fastlane artifacts
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+# Local tooling
+.codex-temp-skills/
